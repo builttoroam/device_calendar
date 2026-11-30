@@ -2,6 +2,12 @@
 
 <!-- To benefit from the current changelog reader in CI/CD, please follow the changelog format from [Keep a Changelog](https://keepachangelog.com/en/1.0.0/). -->
 
+## Unreleased
+
+- Swift Package Manager support on iOS. CocoaPods keeps working.
+- The iOS plugin class is now the Swift `SwiftDeviceCalendarPlugin`. The Objective-C wrapper is removed, because a Swift package target cannot mix languages.
+- Minimum iOS 12.0 (was 8.0).
+
 ## [4.3.1](https://github.com/builttoroam/device_calendar/releases/tag/4.3.1)
 
 - Fixed an [issue](https://github.com/builttoroam/device_calendar/issues/470) that prevented the plugin from being used with Kotlin 1.7.10
